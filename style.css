@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: "標楷體", "Microsoft JhengHei", Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* 導覽列 */
+nav {
+  background: #222;
+  color: white;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 首圖 */
+.hero {
+  background-image: url("images/top2.png");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* 區塊 */
+.section {
+  background: white;
+  padding: 40px 10%;
+}
+
+.section.gray {
+  background: #f0f0f0;
+}
+
+.section h2 {
+  border-left: 5px solid #94B0E3;
+  padding-left: 10px;
+}
+
+/* 表格 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+th {
+  background: #eee;
+  width: 30%;
+}
+
+/* 流程 */
+.timeline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.timeline li {
+  padding: 8px 0;
+  border-bottom: 1px solid #A1D4EA;
+}
+
+/* 下載 */
+.download a {
+  display: inline-block;
+  margin-right: 15px;
+  padding: 10px 18px;
+  background: #7D97ED;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* 頁尾 */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
